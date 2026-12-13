@@ -4,7 +4,7 @@ title: "Demonstrationer i Tirana"
 subTitle: "Fredliga demonstrationer på Skanderbegtorget"
 excerpt: "När jag var på väg till bussen från flygplatsen till Tirana fick jag av en taxichaufför höra att bussen inte går in i staden på grund av demonstrationerna. Om det var sant eller inte spelar inte så stor roll. Jag åkte taxi med honom och ett Italiensk par och blev avsläpp ganska nära Skanderbertorget - platsen där chauffören sa att demonstrationerna snart börjar."
 category: ["Albanien","Tirana"]
-image: "/images/albania/adventure-albania.jpg"
+image: "/images/albania/tirana/skanderbeg-sida.jpg"
 publishDate: 2026-12-06
 
 ---
