@@ -1,7 +1,7 @@
 ---
 
 title: "Albanien och Makedonien"
-subTitle: "Budapest i oktobermörkret"
+subTitle: "Demonstrationer och andra äventyr"
 excerpt: "Nästa resa blir med flyg till Albanien och flyg hem från Makedonien. De platser jag planerar att besöka är Tirana I Albanien samt Struga, Ohrid och Skopje I Makedonien. Då Albanien saknar järnvägsförbindelse med andra länder så behöver jag åka buss. Då väljer jag Flixbus."
 category: ["Albanien","Makedonien"]
 image: "/images/albania/adventure-albania.jpg"
